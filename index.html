@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/mentor-ai-studio-demo/favicon.svg" />
+    <link rel="icon" type="image/x-icon" href="/mentor-ai-studio-demo/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/mentor-ai-studio-demo/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/mentor-ai-studio-demo/apple-touch-icon.png" />
+    <link rel="manifest" href="/mentor-ai-studio-demo/manifest.json" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#02040A" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Google Fonts load asynchronously so they never block first paint on
+         slow connections (fonts swap in once ready via font-display: swap). -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+    <title>Mentor AI Studio by ARKORE LOGICS</title>
+    <style>
+      /* Critical first-paint styles: the app boot screen. Kept inline so a
+         branded screen appears instantly instead of a blank white page while
+         the JS/CSS bundles download (important on slow mobile networks). */
+      html, body { margin: 0; padding: 0; background: #02040A; color: #e2e8f0; }
+      #boot {
+        position: fixed; inset: 0; z-index: 9999;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 18px; background: #02040A; font-family: Inter, system-ui, -apple-system, sans-serif;
+      }
+      #boot .mark {
+        width: 56px; height: 56px; border-radius: 14px;
+        display: flex; align-items: center; justify-content: center;
+        background: #ffffff; border: 1px solid #ffffff;
+        box-shadow: 0 0 40px rgba(99, 102, 241, 0.35);
+      }
+      #boot .mark svg { width: 34px; height: 34px; }
+      #boot .name { font-size: 17px; font-weight: 700; letter-spacing: 0.02em; }
+      #boot .tag { font-size: 10px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.55; }
+      #boot .bar {
+        width: 140px; height: 3px; border-radius: 2px; overflow: hidden;
+        background: rgba(255,255,255,0.08); margin-top: 6px;
+      }
+      #boot .bar::after {
+        content: ""; display: block; width: 40%; height: 100%; border-radius: 2px;
+        background: linear-gradient(90deg, #6366f1, #22d3ee);
+        animation: boot-slide 1.1s ease-in-out infinite;
+      }
+      @keyframes boot-slide { 0% { transform: translateX(-100%); } 100% { transform: translateX(350%); } }
+    </style>
+    <script type="module" crossorigin src="/mentor-ai-studio-demo/assets/index-BXyv2QAs.js"></script>
+    <link rel="modulepreload" crossorigin href="/mentor-ai-studio-demo/assets/vendor-D72hFYxG.js">
+    <link rel="modulepreload" crossorigin href="/mentor-ai-studio-demo/assets/motion-CjiRjEIS.js">
+    <link rel="modulepreload" crossorigin href="/mentor-ai-studio-demo/assets/icons-D1cTY8EE.js">
+    <link rel="stylesheet" crossorigin href="/mentor-ai-studio-demo/assets/index-BUTPK1du.css">
+  </head>
+  <body class="bg-surface antialiased">
+    <div id="root">
+      <div id="boot" aria-label="Loading Mentor AI Studio">
+        <div class="mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2 L20 20 H16.4 L12 9.5 L7.6 20 H4 Z" />
+            <path d="M9.8 15.5 H14.2" />
+          </svg>
+        </div>
+        <div class="name">Mentor AI Studio</div>
+        <div class="tag">by ARKORE LOGICS</div>
+        <div class="bar"></div>
+      </div>
+    </div>
+  </body>
+</html>
